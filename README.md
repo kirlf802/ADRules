@@ -8,8 +8,8 @@
 
 | 类型       | 链接                                                                                       |
 |------------|------------------------------------------------------------------------------------------|
-| 黑名单规则 | [black.txt](https://raw.githubusercontent.com/kirlf802/Who520/main/black.txt)          |
-| 白名单规则 | [white.txt](https://raw.githubusercontent.com/kirlf802/Who520/main/white.txt)          |
+| 黑名单规则 | [black.txt](https://raw.githubusercontent.com/kirlf802/ADRules/main/black.txt)          |
+| 白名单规则 | [white.txt](https://raw.githubusercontent.com/kirlf802/ADRules/main/white.txt)          |
 
 ## 🚀 快速使用
 
