@@ -9,7 +9,7 @@
 | 类型       | 链接                                                                                       |
 |------------|------------------------------------------------------------------------------------------|
 | 黑名单规则 | [black.txt](https://raw.githubusercontent.com/kirlf802/ADRules/main/black.txt)          |
-| 白名单规则 | [white.txt](https://raw.githubusercontent.com/kirlf802/ADRules/main/white.txt)          |
+| 白名单规则 | [white.txt](https://raw.githubusercontent.com/kirlf802/ADRules/main/white2.txt)          |
 
 ## 🚀 快速使用
 
