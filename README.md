@@ -18,7 +18,5 @@
 2. 添加黑名单规则URL，并启用定期更新。
 
 
-### Hosts文件
-```bash
-curl -o /etc/hosts https://raw.githubusercontent.com/kirlf802
+
 
